@@ -5,3 +5,4 @@ sudo apt-get install fcitx-googlepinyin
 重启  
 在settings->Text Entry里，添加输入源，搜索google-pinyin添加即可
 3. 安装opencv：https://docs.opencv.org/master/d7/d9f/tutorial_linux_install.html
+4. 在anaconda中安装opencv：conda install -c conda-forge opencv
