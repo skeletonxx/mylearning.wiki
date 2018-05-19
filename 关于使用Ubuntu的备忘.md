@@ -10,3 +10,4 @@ sudo apt-get install fcitx-googlepinyin
 sudo apt-get install libglu1-mesa-dev  
 sudo apt-get install libglut-dev  
 sudo apt-get install freeglut3-dev
+6. 安装完库及时更新：sudo ldconfig
