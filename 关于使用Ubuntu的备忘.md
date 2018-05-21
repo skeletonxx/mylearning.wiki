@@ -18,3 +18,4 @@ sudo apt-get install libglut-dev
 sudo apt-get install freeglut3-dev
 6. 安装完库及时更新：sudo ldconfig
 7. cmake -DINSTALL_CREATE_DISTRIB=ON  
+laravel diagnose 莫名其妙
