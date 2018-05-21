@@ -1,3 +1,9 @@
+&copy;
+AT&T
+>This is an H1
+==============
+this is an h2
+-------------
 1. 启用root权限：sudo passwd root
 2. 设置googlepinyin输入法：
 sudo apt-get install fcitx-googlepinyin  
